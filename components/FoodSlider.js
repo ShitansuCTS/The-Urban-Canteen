@@ -30,7 +30,7 @@ const FoodSlider = () => {
             <span class="eyebrow-line"></span>
           </div>
               
-              <h2>
+              <h2 className="wow fadeInUp mb-4" data-wow-duration="0.8s">
                 Savour the <span style={{ color: "var(--theme)" }}> Flavours</span>,<br /> Feel the <span style={{ color: "var(--theme)" }}> Vibe </span>
               </h2>
             </div>

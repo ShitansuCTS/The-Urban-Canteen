@@ -11,15 +11,26 @@ const InstagramBannerSlider = () => {
 
   const images = [
     "03.webp",
+    "vibe-3.webp",
     "02.webp",
+    "vibe-5.webp",
     "01.webp",
     "04.webp",
-    "05.webp",
+    "15.webp",
+    "vibe-7.webp",
     "03.webp",
     "02.webp",
+    "vibe-12.webp",
     "03.webp",
     "04.webp",
+    "vibe-13.webp",
     "05.webp",
+    "vibe-16.webp",
+    "06.webp",
+    "09.webp",
+    "vibe-21.webp",
+    "12.webp",
+    "vibe-22.webp",
   ];
 
   return (
