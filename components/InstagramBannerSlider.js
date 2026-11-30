@@ -1,13 +1,12 @@
+
 "use client";
 
 import { useRef } from "react";
 import Link from "next/link";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation } from "swiper/modules";
 
 const InstagramBannerSlider = () => {
-  const prevRef = useRef(null);
-  const nextRef = useRef(null);
+  const swiperRef = useRef(null);
 
   const images = [
     "03.webp",
@@ -39,29 +38,23 @@ const InstagramBannerSlider = () => {
 
         {/* Previous Button */}
         <button
-          ref={prevRef}
           className="instagram-prev"
           type="button"
           aria-label="Previous"
+          onClick={() => swiperRef.current?.slidePrev()}
         >
           <i className="far fa-long-arrow-left" />
         </button>
 
         <Swiper
-          modules={[Navigation]}
           className="instagram-banner-slider"
+          onSwiper={(swiper) => {
+            swiperRef.current = swiper;
+          }}
           slidesPerView={3}
           spaceBetween={25}
           loop={true}
           speed={800}
-          navigation={{
-            prevEl: prevRef.current,
-            nextEl: nextRef.current,
-          }}
-          onBeforeInit={(swiper) => {
-            swiper.params.navigation.prevEl = prevRef.current;
-            swiper.params.navigation.nextEl = nextRef.current;
-          }}
           breakpoints={{
             0: {
               slidesPerView: 1,
@@ -100,10 +93,10 @@ const InstagramBannerSlider = () => {
 
         {/* Next Button */}
         <button
-          ref={nextRef}
           className="instagram-next"
           type="button"
           aria-label="Next"
+          onClick={() => swiperRef.current?.slideNext()}
         >
           <i className="far fa-long-arrow-right" />
         </button>
