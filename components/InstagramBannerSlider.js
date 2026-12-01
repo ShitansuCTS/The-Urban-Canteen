@@ -9,7 +9,7 @@ const InstagramBannerSlider = () => {
   const swiperRef = useRef(null);
 
   const images = [
-    "03.webp",
+   
     "24.webp",
     "02.webp",
     "vibe-5.webp",
@@ -21,7 +21,7 @@ const InstagramBannerSlider = () => {
     "13.webp",
     "vibe-12.webp",
     "03.webp",
-    "04.webp",
+    
     "vibe-13.webp",
     "05.webp",
     "07.webp",
