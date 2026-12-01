@@ -61,12 +61,13 @@ const page = () => {
                   <div className="section-title">
                     <span className="wow fadeInUp home-about-subtitle">About The Urban Canteen</span>
                     <h2 className="wow fadeInUp" data-wow-delay=".3s">
-                      Where Good Food Meets  <span style={{ color: "Var(--theme)" }}>Great Vibes.</span>
+                      A World of Flavours. A Place for  <span style={{ color: "Var(--theme)" }}>Great Vibes.</span>
                     </h2>
                   </div>
                   <p className="wow fadeInUp" data-wow-delay=".5s">
-                    The Urban Canteen is more than just a place to eat — it’s a space to gather, relax, and enjoy great food. From freshly prepared favourites to refreshing drinks, every
-                    plate is crafted with quality ingredients and served with a touch of care.
+                    The Urban Canteen is a modern multi-cuisine café and restaurant where delicious food meets a welcoming atmosphere. From flavourful Indian meals and comforting thalis to delicious pizzas, pastas, noodles, freshly prepared bites, and refreshing beverages, our menu brings together something for every craving.
+<br />
+Whether you're stopping by for breakfast, catching up over coffee, enjoying a relaxed meal with friends, or celebrating special moments, The Urban Canteen offers the perfect blend of great flavours, warm hospitality, and contemporary cafe vibes.
                   </p>
                   <div className="icon-area">
                     <div
