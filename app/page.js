@@ -86,7 +86,7 @@ const Page = () => {
                       data-wow-delay="0.15s"
                       data-wow-duration="0.9s"
                     >
-                      A Chic Cafe for Every <br /><span>Mood & Moment</span>
+                      A Cafe for Every <br /><span>Mood & Moment</span>
                     </h2>
 
                     <div

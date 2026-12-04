@@ -234,6 +234,7 @@
     white-space: normal;
     flex-direction: column;
     gap: 0;
+    margin-bottom: 20px;
   }
 
   .hero-subtitle {
