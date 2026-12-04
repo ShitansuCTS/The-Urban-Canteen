@@ -175,8 +175,7 @@ const Page = () => {
               data-wow-delay="0.3s"
               data-wow-duration="0.9s"
             >
-              Where beautiful interiors, warm hospitality and unforgettable
-              flavors come together.
+              A contemporary cafe and dining space in Bhubaneswar, made for meals, conversations and moments worth sharing.
             </p>
 
             <div className="premium-divider wow fadeInUp" data-wow-delay="0.4s">
@@ -226,13 +225,13 @@ const Page = () => {
                       className="home-about-subtitle wow fadeInUp"
                       data-wow-duration="0.8s"
                     >
-                      A Taste Worth Coming Back For
+                      A Place to Relax, Connect & Celebrate
                     </span>
 
                     <h2 className="wow fadeInUp" data-wow-delay="0.15s">
-                      Good Food. Great Vibes. <br />
+                     Where Every Moment <br />
                       <span style={{ color: "var(--theme)" }}>
-                        Urban Moments.{" "}
+                        Feels Special.{" "}
                       </span>
                     </h2>
                   </div>

@@ -76,16 +76,7 @@ const Footer = () => {
                         <i className="fab fa-instagram" style={{ marginRight: "10px" }} />Instagram
                       </a>
                     </li>
-                    <li>
-                      <a href="#">
-                        <i className="fab fa-twitter" style={{ marginRight: "10px" }} />Twitter
-                      </a>
-                    </li>
-                    <li>
-                      <a href="#">
-                        <i className="fab fa-youtube" style={{ marginRight: "10px" }} />Youtube
-                      </a>
-                    </li>
+                    
 
                   </ul>
                 </div>
